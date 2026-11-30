@@ -3,29 +3,34 @@
     <channel>
         <title>Melora</title>
         <item>
-            <title>1.0.42</title>
-            <pubDate>Sun, 29 Nov 2026 02:12:43 +0800</pubDate>
+            <title>1.0.43</title>
+            <pubDate>Mon, 30 Nov 2026 12:26:50 +0800</pubDate>
             <sparkle:fullReleaseNotesLink>https://melora.zausau.com/changelog/</sparkle:fullReleaseNotesLink>
-            <sparkle:version>1.0.42</sparkle:version>
-            <sparkle:shortVersionString>1.0.42</sparkle:shortVersionString>
+            <sparkle:version>1.0.43</sparkle:version>
+            <sparkle:shortVersionString>1.0.43</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
             <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
             <description><![CDATA[<h3>New</h3>
 <ul>
-<li>View combined daily token totals and per-Mac breakdowns across your Macs in Usage History while deduplicating shared subscription and OpenAI organization quotas (off by default; enable Cross-Device Usage Sync in Settings on each Mac signed in to the same iCloud account).</li>
+<li>Open the new Tasks tab in the Usage window to see token usage per agent task, split into input, output, cache read, cache write and reasoning, with subtasks rolled up into their parent task.</li>
+<li>Compare token totals, cache hit ratio and output share across selected tasks or models, and filter or sort the task list by model, tokens, cost or recent activity.</li>
+<li>See an estimated USD cost for each task based on public API rates for exactly listed models; tokens from unpriced models are shown separately and never counted as $0.</li>
+<li>Switch between Macs signed in to the same iCloud account from the menu bar panel to view another Mac&#x27;s usage snapshot read-only, with clear online, out-of-date and unknown status.</li>
+</ul>
+<h3>Improved</h3>
+<ul>
+<li>Show token values in Usage History with one consistent unit per column, align the billing-cycle cards, and use distinct colors when several series share a chart.</li>
 </ul>
 <h3>Fixed</h3>
 <ul>
-<li>Keep long session titles inside their slot in the Dynamic Island so they no longer overlap subtitles, tool names, or timers or spill past the bar, and ignore background task notifications when picking a title.</li>
-<li>Update the paired iPhone takeover footer while you are at your Mac to clarify that you can handle approvals on your phone once you step away, instead of saying phone approval is unavailable.</li>
+<li>Keep showing the last loaded Usage History with a Retry option when a reload fails, and note when daily totals recorded under another time zone are excluded from the current view.</li>
 </ul>
 <h3>Note</h3>
 <ul>
-<li>Pairs with TestFlight iPhone build 70 for the updated takeover wording.</li>
 <li>Requires macOS 14.0 or later.</li>
 </ul>
 ]]></description>
-            <enclosure url="https://github.com/monoedge-labs/melora-releases/releases/download/v1.0.42/Melora_v1.0.42_arm64.zip" length="13185830" type="application/octet-stream" sparkle:edSignature="91hOSjLgmUJp/SU5W5cBzwphMSmrrCZ4Uthcu6gmXms2tkj3ySl55ChBorCIUdntUZhGeS37NCKHUN3diXm2Cw=="/>
+            <enclosure url="https://github.com/monoedge-labs/melora-releases/releases/download/v1.0.43/Melora_v1.0.43_arm64.zip" length="14130139" type="application/octet-stream" sparkle:edSignature="WqIae2/ESs8rxXDuAoHi4QUqaPkxx9w/5rqVlp4LS1Qt+Zfk2GrzaKKNBdpXtNP/mNKf0c4XQkM80saEj9mIBA=="/>
         </item>
     </channel>
 </rss>
