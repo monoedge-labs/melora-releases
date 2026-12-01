@@ -3,34 +3,28 @@
     <channel>
         <title>Melora</title>
         <item>
-            <title>1.0.43</title>
-            <pubDate>Mon, 30 Nov 2026 12:26:50 +0800</pubDate>
+            <title>1.0.44</title>
+            <pubDate>Tue, 01 Dec 2026 20:11:38 +0800</pubDate>
             <sparkle:fullReleaseNotesLink>https://melora.zausau.com/changelog/</sparkle:fullReleaseNotesLink>
-            <sparkle:version>1.0.43</sparkle:version>
-            <sparkle:shortVersionString>1.0.43</sparkle:shortVersionString>
+            <sparkle:version>1.0.44</sparkle:version>
+            <sparkle:shortVersionString>1.0.44</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
             <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
             <description><![CDATA[<h3>New</h3>
 <ul>
-<li>Open the new Tasks tab in the Usage window to see token usage per agent task, split into input, output, cache read, cache write and reasoning, with subtasks rolled up into their parent task.</li>
-<li>Compare token totals, cache hit ratio and output share across selected tasks or models, and filter or sort the task list by model, tokens, cost or recent activity.</li>
-<li>See an estimated USD cost for each task based on public API rates for exactly listed models; tokens from unpriced models are shown separately and never counted as $0.</li>
-<li>Switch between Macs signed in to the same iCloud account from the menu bar panel to view another Mac&#x27;s usage snapshot read-only, with clear online, out-of-date and unknown status.</li>
-</ul>
-<h3>Improved</h3>
-<ul>
-<li>Show token values in Usage History with one consistent unit per column, align the billing-cycle cards, and use distinct colors when several series share a chart.</li>
+<li>Run <code>melora feedback</code> in the terminal to report a problem or suggest a feature, with an optional environment summary attached to the prefilled report.</li>
+<li>Install every bundled agent skill with <code>melora skill install</code>, including a new feedback skill that helps coding agents draft and submit reports.</li>
 </ul>
 <h3>Fixed</h3>
 <ul>
-<li>Keep showing the last loaded Usage History with a Retry option when a reload fails, and note when daily totals recorded under another time zone are excluded from the current view.</li>
+<li>Show the real first question as the title of Claude Code sessions that Melora reads back from their transcript, such as after Melora restarts.</li>
 </ul>
 <h3>Note</h3>
 <ul>
 <li>Requires macOS 14.0 or later.</li>
 </ul>
 ]]></description>
-            <enclosure url="https://github.com/monoedge-labs/melora-releases/releases/download/v1.0.43/Melora_v1.0.43_arm64.zip" length="14130139" type="application/octet-stream" sparkle:edSignature="WqIae2/ESs8rxXDuAoHi4QUqaPkxx9w/5rqVlp4LS1Qt+Zfk2GrzaKKNBdpXtNP/mNKf0c4XQkM80saEj9mIBA=="/>
+            <enclosure url="https://github.com/monoedge-labs/melora-releases/releases/download/v1.0.44/Melora_v1.0.44_arm64.zip" length="14151586" type="application/octet-stream" sparkle:edSignature="CEaCRGjE6SXAqn/i2ORMEUS5ub/jsxhrJ9O5FDV6fFX26uqNOOcIckFCH2l8bha+tBDacmd8kaMylz5Tc9bqBg=="/>
         </item>
     </channel>
 </rss>
