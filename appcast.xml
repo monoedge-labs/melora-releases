@@ -3,31 +3,29 @@
     <channel>
         <title>Melora</title>
         <item>
-            <title>1.0.45</title>
-            <pubDate>Wed, 02 Dec 2026 11:35:33 +0800</pubDate>
+            <title>1.0.46</title>
+            <pubDate>Thu, 03 Dec 2026 00:37:46 +0800</pubDate>
             <sparkle:fullReleaseNotesLink>https://melora.zausau.com/changelog/</sparkle:fullReleaseNotesLink>
-            <sparkle:version>1.0.45</sparkle:version>
-            <sparkle:shortVersionString>1.0.45</sparkle:shortVersionString>
+            <sparkle:version>1.0.46</sparkle:version>
+            <sparkle:shortVersionString>1.0.46</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
             <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
             <description><![CDATA[<h3>New</h3>
 <ul>
-<li>Arrange built-in and custom vendors in any order with Reorder in Settings › Models &amp; Subscriptions; the menu bar panel, side rail, Dynamic Island and status bar rotation follow the same order, and Reset to Default Order restores the original grouping.</li>
-<li>See how each agent contributes on each Mac in Usage History when Cross-Device Usage Sync is on, with device labels on daily, model and weekly breakdowns and a shortcut from the Recent tab.</li>
-<li>Read quota reset times in Custom Hooks: <code>quota.refreshed</code> adds <code>resets_at</code> for each window and <code>MELORA_RESET_CARDS</code> with Codex reset card expiry times, and quota warning, critical and depleted events add <code>MELORA_RESETS_AT</code>.</li>
+<li>Read what 1% of a quota window is worth in tokens on the new Quota page in Usage History, and see whether your subscription plan appears to have shrunk, with a plain-language explanation of how it is calculated.</li>
+<li>Browse a redesigned Usage History overview with a summary card, daily and weekly trend charts, top agents and models, and per-device breakdowns when you use several Macs.</li>
 </ul>
-<h3>Fixed</h3>
+<h3>Improved</h3>
 <ul>
-<li>Fix the Dynamic Island avatar staying highlighted after the island collapses, and the waiting-for-input dot counting sessions whose agent has already quit.</li>
-<li>Keep the session title readable in the Dynamic Island by truncating long tool names; hover over a truncated name to see it in full.</li>
-<li>Give the Inbox button in the menu bar panel footer the same rounded background as the buttons beside it.</li>
+<li>Switch quickly between multiple Macs and iPhones with each iCloud account kept separate and readings that stay fresh; a temporary iCloud outage keeps your selection, while signing out clears it.</li>
+<li>Sessions whose agent has already quit no longer count as waiting for input; the Dynamic Island, menu bar panel and iPhone now agree.</li>
 </ul>
 <h3>Note</h3>
 <ul>
 <li>Requires macOS 14.0 or later.</li>
 </ul>
 ]]></description>
-            <enclosure url="https://github.com/monoedge-labs/melora-releases/releases/download/v1.0.45/Melora_v1.0.45_arm64.zip" length="14346404" type="application/octet-stream" sparkle:edSignature="mPeHGDCaglRx1Qi8n50ycr4hYkv+BiKV9smiDATs4KmMMiOdnhqZbPqQ2ArhhLRCK7dNvDcw1jGz7JVkdYRaAQ=="/>
+            <enclosure url="https://github.com/monoedge-labs/melora-releases/releases/download/v1.0.46/Melora_v1.0.46_arm64.zip" length="14652417" type="application/octet-stream" sparkle:edSignature="0Ubv8un8PKP4Hh/ldpWBvaP1PogYP2gOGwWYQnmO54Xq9BpLyCn0WgCEgdGtQ8o/kHH/kvnj6p1/vkS9eVrXCQ=="/>
         </item>
     </channel>
 </rss>
