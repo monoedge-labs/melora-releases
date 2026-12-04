@@ -3,38 +3,27 @@
     <channel>
         <title>Melora</title>
         <item>
-            <title>1.0.47</title>
-            <pubDate>Fri, 04 Dec 2026 00:19:59 +0800</pubDate>
+            <title>1.0.48</title>
+            <pubDate>Fri, 04 Dec 2026 11:07:20 +0800</pubDate>
             <sparkle:fullReleaseNotesLink>https://melora.zausau.com/changelog/</sparkle:fullReleaseNotesLink>
-            <sparkle:version>1.0.47</sparkle:version>
-            <sparkle:shortVersionString>1.0.47</sparkle:shortVersionString>
+            <sparkle:version>1.0.48</sparkle:version>
+            <sparkle:shortVersionString>1.0.48</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
             <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-            <description><![CDATA[<h3>New</h3>
+            <description><![CDATA[<h3>Improved</h3>
 <ul>
-<li>Choose where Melora reads local Pi and pi-review session logs in Settings &gt; Advanced &gt; Usage Sources, so sessions in custom folders count toward your usage without setting environment variables.</li>
-<li>Give your iPhone a custom name; it appears in the pairing prompt and in the paired list on your Mac.</li>
-</ul>
-<h3>Improved</h3>
-<ul>
-<li>Claude Code account switching is more reliable: Keychain credentials restore cleanly after a failed switch, a denied Keychain write can be retried with one click, accounts whose email cannot be identified wait for your confirmation, and an out-of-sync login is flagged with a one-click re-sync.</li>
-<li>Usage History gains clearer sample-size wording, fuller VoiceOver reading of ranked rows, and a hint when the current period includes an unfinished day.</li>
-<li>The Mac quick switcher recovers on its own while the panel stays open.</li>
-<li>Your iPhone receives attention-inbox updates immediately after reconnecting, and background syncing reads less data.</li>
-<li>Internal tool names such as request_user_input no longer appear on screen; question tools read &quot;Question&quot; and unknown tools read &quot;Unknown tool&quot;.</li>
-<li>Refined English and Chinese wording across Usage, Settings, Activity, Notifications and iPhone pairing.</li>
+<li>Clearer English and Chinese wording in the Pi and pi-review session log folder settings, including the status labels for missing or unreadable folders and the warnings shown when a session folder is unavailable.</li>
 </ul>
 <h3>Fixed</h3>
 <ul>
-<li>Quota windows with a missing or zero reset time now show the reset as unknown instead of a 1970 date or a wrong countdown, consistently across the menu bar, hooks, hardware and iPhone.</li>
-<li>On Macs without a notch, the virtual Dynamic Island keeps the menu bar height when the menu bar auto-hides, and the avatar setting no longer mentions the notch.</li>
+<li>Daily usage for past days no longer drops when a local session log is deleted, moved to another folder or shortened; the usage heatmap, day details and Usage History keep the history of vanished sessions and restore past-day readings that had already dropped.</li>
 </ul>
 <h3>Note</h3>
 <ul>
 <li>Requires macOS 14.0 or later.</li>
 </ul>
 ]]></description>
-            <enclosure url="https://github.com/monoedge-labs/melora-releases/releases/download/v1.0.47/Melora_v1.0.47_arm64.zip" length="14758715" type="application/octet-stream" sparkle:edSignature="cEBRSN1d5CQgyxiGYRMwZGyon3dYgcC02g7EBEpkeFc/EmRRnXj1CMeFg93Hts1Z/cqTBloHFGdroEknykedDA=="/>
+            <enclosure url="https://github.com/monoedge-labs/melora-releases/releases/download/v1.0.48/Melora_v1.0.48_arm64.zip" length="14773295" type="application/octet-stream" sparkle:edSignature="0HPor8ziSHjcN405ljo2GJ3rzBjFACDFcXBkQk5D1QfWIUVuj400CJNuVw1bC7f4goTfoMIip1rUxpOvjuEkDQ=="/>
         </item>
     </channel>
 </rss>
