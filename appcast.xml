@@ -3,33 +3,24 @@
     <channel>
         <title>Melora</title>
         <item>
-            <title>1.0.50</title>
-            <pubDate>Tue, 22 Dec 2026 23:59:34 +0800</pubDate>
+            <title>1.0.51</title>
+            <pubDate>Wed, 23 Dec 2026 01:03:26 +0800</pubDate>
             <sparkle:fullReleaseNotesLink>https://melora.zausau.com/changelog/</sparkle:fullReleaseNotesLink>
-            <sparkle:version>1.0.50</sparkle:version>
-            <sparkle:shortVersionString>1.0.50</sparkle:shortVersionString>
+            <sparkle:version>1.0.51</sparkle:version>
+            <sparkle:shortVersionString>1.0.51</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
             <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-            <description><![CDATA[<h3>New</h3>
+            <description><![CDATA[<h3>Fixed</h3>
 <ul>
-<li>Jump from a Melora session straight to its Rex terminal pane; if that pane is gone, Melora opens Rex instead. Takes effect after you apply the hook update Melora offers in Settings.</li>
-</ul>
-<h3>Improved</h3>
-<ul>
-<li>After 50 task-complete iPhone notifications in an hour, further completions arrive as combined summaries instead of one alert each.</li>
-<li>Usage history now lists Macs that are online but have not uploaded usage, shows that they are excluded from the total, and tells you where to check.</li>
-</ul>
-<h3>Fixed</h3>
-<ul>
-<li>Providers you have not signed in to no longer show an empty usage card in the menu bar panel; a connected provider that fails to refresh keeps its card and recovery hint.</li>
-<li>Push settings now tell you when the server rate limit skipped some completion alerts, instead of dropping them silently.</li>
+<li>Clicking a session now takes you to its exact window or tab in Rex, iTerm, Terminal, and Ghostty instead of only opening the app. macOS asks for permission the first time you jump to each app.</li>
+<li>In the compact Dynamic Island, the status dot and tool name no longer drift out of place when it switches between sessions.</li>
 </ul>
 <h3>Note</h3>
 <ul>
 <li>Requires macOS 14.0 or later.</li>
 </ul>
 ]]></description>
-            <enclosure url="https://github.com/monoedge-labs/melora-releases/releases/download/v1.0.50/Melora_v1.0.50_arm64.zip" length="15081148" type="application/octet-stream" sparkle:edSignature="8a6JVK6icJmnnLr181Meip275osRADJSqRBLkNQZ3wZRYzs32Fc8gIaHiebyTlH3u+qE2oD8bt+RF2+9FfFMAA=="/>
+            <enclosure url="https://github.com/monoedge-labs/melora-releases/releases/download/v1.0.51/Melora_v1.0.51_arm64.zip" length="15089031" type="application/octet-stream" sparkle:edSignature="DG9NCR3YUPzdZoPuQ0HpcHQwTNPyckgq2uccN5Nl6r2nBPkNH8OFUQw/8gF7IENxg7IaFYu/inVkVet52rspBA=="/>
         </item>
     </channel>
 </rss>
