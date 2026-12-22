@@ -3,28 +3,33 @@
     <channel>
         <title>Melora</title>
         <item>
-            <title>1.0.49</title>
-            <pubDate>Sun, 06 Dec 2026 21:25:44 +0800</pubDate>
+            <title>1.0.50</title>
+            <pubDate>Tue, 22 Dec 2026 23:59:34 +0800</pubDate>
             <sparkle:fullReleaseNotesLink>https://melora.zausau.com/changelog/</sparkle:fullReleaseNotesLink>
-            <sparkle:version>1.0.49</sparkle:version>
-            <sparkle:shortVersionString>1.0.49</sparkle:shortVersionString>
+            <sparkle:version>1.0.50</sparkle:version>
+            <sparkle:shortVersionString>1.0.50</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
             <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
             <description><![CDATA[<h3>New</h3>
 <ul>
-<li>Choose where Melora reads local Codex session logs in Settings &gt; Advanced &gt; Usage Sources: keep the default folder, add custom folders, or both; usage from every enabled folder is counted, a folder that is missing or unreadable is flagged, and changes take effect without restarting Melora.</li>
-<li>Remove an out-of-date Mac from the Mac quick switcher with Remove from List, or from Switch Mac on iPhone; after a confirmation it disappears from the list on all your devices, while This Mac, online Macs, synced usage history, pairing and notifications are kept.</li>
+<li>Jump from a Melora session straight to its Rex terminal pane; if that pane is gone, Melora opens Rex instead. Takes effect after you apply the hook update Melora offers in Settings.</li>
 </ul>
 <h3>Improved</h3>
 <ul>
-<li>Shorter, clearer English and Chinese wording in confirmation dialogs, footnotes and descriptions across Usage, Settings, Mac devices, membership, and the iPhone pairing, notification and account screens.</li>
+<li>After 50 task-complete iPhone notifications in an hour, further completions arrive as combined summaries instead of one alert each.</li>
+<li>Usage history now lists Macs that are online but have not uploaded usage, shows that they are excluded from the total, and tells you where to check.</li>
+</ul>
+<h3>Fixed</h3>
+<ul>
+<li>Providers you have not signed in to no longer show an empty usage card in the menu bar panel; a connected provider that fails to refresh keeps its card and recovery hint.</li>
+<li>Push settings now tell you when the server rate limit skipped some completion alerts, instead of dropping them silently.</li>
 </ul>
 <h3>Note</h3>
 <ul>
 <li>Requires macOS 14.0 or later.</li>
 </ul>
 ]]></description>
-            <enclosure url="https://github.com/monoedge-labs/melora-releases/releases/download/v1.0.49/Melora_v1.0.49_arm64.zip" length="14862597" type="application/octet-stream" sparkle:edSignature="z/WggvNDdQMeYdWD+RSrc7ukFgfddDyhK87I12EVQRF2MqrwVJfsnaNQpAZBWD7Yje+Yf8P3ARsCgM+CcDeVDg=="/>
+            <enclosure url="https://github.com/monoedge-labs/melora-releases/releases/download/v1.0.50/Melora_v1.0.50_arm64.zip" length="15081148" type="application/octet-stream" sparkle:edSignature="8a6JVK6icJmnnLr181Meip275osRADJSqRBLkNQZ3wZRYzs32Fc8gIaHiebyTlH3u+qE2oD8bt+RF2+9FfFMAA=="/>
         </item>
     </channel>
 </rss>
