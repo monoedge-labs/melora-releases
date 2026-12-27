@@ -3,24 +3,30 @@
     <channel>
         <title>Melora</title>
         <item>
-            <title>1.0.51</title>
-            <pubDate>Wed, 23 Dec 2026 01:03:26 +0800</pubDate>
+            <title>1.0.52</title>
+            <pubDate>Sun, 27 Dec 2026 11:06:54 +0800</pubDate>
             <sparkle:fullReleaseNotesLink>https://melora.zausau.com/changelog/</sparkle:fullReleaseNotesLink>
-            <sparkle:version>1.0.51</sparkle:version>
-            <sparkle:shortVersionString>1.0.51</sparkle:shortVersionString>
+            <sparkle:version>1.0.52</sparkle:version>
+            <sparkle:shortVersionString>1.0.52</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
             <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-            <description><![CDATA[<h3>Fixed</h3>
+            <description><![CDATA[<h3>Improved</h3>
 <ul>
-<li>Clicking a session now takes you to its exact window or tab in Rex, iTerm, Terminal, and Ghostty instead of only opening the app. macOS asks for permission the first time you jump to each app.</li>
-<li>In the compact Dynamic Island, the status dot and tool name no longer drift out of place when it switches between sessions.</li>
+<li>Quota for your other signed-in Codex accounts now refreshes in the background, so it stays current without opening the account switcher.</li>
+<li>Membership status now refreshes when you return to Melora, so a membership bought on iPhone shows up on your Mac sooner.</li>
+<li>The inbox reaches your paired iPhone more reliably when it connects remotely.</li>
+</ul>
+<h3>Fixed</h3>
+<ul>
+<li>Antigravity CLI now shows as working when another app starts it in the background.</li>
+<li>If Melora quits before a task-finished notification reaches your iPhone, it is sent when you reopen Melora within a few minutes.</li>
 </ul>
 <h3>Note</h3>
 <ul>
 <li>Requires macOS 14.0 or later.</li>
 </ul>
 ]]></description>
-            <enclosure url="https://github.com/monoedge-labs/melora-releases/releases/download/v1.0.51/Melora_v1.0.51_arm64.zip" length="15089031" type="application/octet-stream" sparkle:edSignature="DG9NCR3YUPzdZoPuQ0HpcHQwTNPyckgq2uccN5Nl6r2nBPkNH8OFUQw/8gF7IENxg7IaFYu/inVkVet52rspBA=="/>
+            <enclosure url="https://github.com/monoedge-labs/melora-releases/releases/download/v1.0.52/Melora_v1.0.52_arm64.zip" length="15023511" type="application/octet-stream" sparkle:edSignature="IXsLxisLdIfsEd1DyCOHkLg/pCkvcJy7rm6quk9Od2p6aA7os9yybwvmyEwZEx84xQ/5tvUT0qPSHL0K4grUAQ=="/>
         </item>
     </channel>
 </rss>
