@@ -3,27 +3,23 @@
     <channel>
         <title>Melora</title>
         <item>
-            <title>1.0.54</title>
-            <pubDate>Mon, 28 Dec 2026 23:51:57 +0800</pubDate>
+            <title>1.0.55</title>
+            <pubDate>Tue, 29 Dec 2026 02:37:20 +0800</pubDate>
             <sparkle:fullReleaseNotesLink>https://melora.zausau.com/changelog/</sparkle:fullReleaseNotesLink>
-            <sparkle:version>1.0.54</sparkle:version>
-            <sparkle:shortVersionString>1.0.54</sparkle:shortVersionString>
+            <sparkle:version>1.0.55</sparkle:version>
+            <sparkle:shortVersionString>1.0.55</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
             <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-            <description><![CDATA[<h3>New</h3>
+            <description><![CDATA[<h3>Fixed</h3>
 <ul>
-<li>Show compact Orca and T3 Code host badges on active and pending session rows in the menu panel, side rail, Dynamic Island, and remote Mac views so you can spot sessions running inside those hosts at a glance.</li>
-</ul>
-<h3>Improved</h3>
-<ul>
-<li>Sync privacy-safe Orca and T3 Code host badges to paired iPhone session lists and approval cards while keeping standard terminal sessions uncluttered.</li>
+<li>Show a Rex badge for sessions running in Rex and remove the incorrect Orca badge from sessions that open a folder in Finder.</li>
 </ul>
 <h3>Note</h3>
 <ul>
 <li>Requires macOS 14.0 or later.</li>
 </ul>
 ]]></description>
-            <enclosure url="https://github.com/monoedge-labs/melora-releases/releases/download/v1.0.54/Melora_v1.0.54_arm64.zip" length="15067044" type="application/octet-stream" sparkle:edSignature="6eg/MHCvPWRezdPe81w6bnzniMhxsQHse/WP4vvSdtEX4uVvD6+1/3ua+anW7vCtK5W7ZiK7qAH8jMbeA7orDA=="/>
+            <enclosure url="https://github.com/monoedge-labs/melora-releases/releases/download/v1.0.55/Melora_v1.0.55_arm64.zip" length="15068825" type="application/octet-stream" sparkle:edSignature="X7DRWuZbgnQuFczkJpzcmZcJpmpihwVydAYVIbNyoJ8mrTGY9dr9wmYYw4KQtY4oFnJXen9HqzL/t53PrVYyBA=="/>
         </item>
     </channel>
 </rss>
