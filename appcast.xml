@@ -3,30 +3,27 @@
     <channel>
         <title>Melora</title>
         <item>
-            <title>1.0.52</title>
-            <pubDate>Sun, 27 Dec 2026 11:06:54 +0800</pubDate>
+            <title>1.0.53</title>
+            <pubDate>Mon, 28 Dec 2026 21:11:46 +0800</pubDate>
             <sparkle:fullReleaseNotesLink>https://melora.zausau.com/changelog/</sparkle:fullReleaseNotesLink>
-            <sparkle:version>1.0.52</sparkle:version>
-            <sparkle:shortVersionString>1.0.52</sparkle:shortVersionString>
+            <sparkle:version>1.0.53</sparkle:version>
+            <sparkle:shortVersionString>1.0.53</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
             <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-            <description><![CDATA[<h3>Improved</h3>
+            <description><![CDATA[<h3>New</h3>
 <ul>
-<li>Quota for your other signed-in Codex accounts now refreshes in the background, so it stays current without opening the account switcher.</li>
-<li>Membership status now refreshes when you return to Melora, so a membership bought on iPhone shows up on your Mac sooner.</li>
-<li>The inbox reaches your paired iPhone more reliably when it connects remotely.</li>
+<li>Add T3 Code session recognition and jump-back so clicking a notification or session row opens the matching T3 Code thread directly, falling back to activating the app when thread coordinates are unavailable.</li>
 </ul>
-<h3>Fixed</h3>
+<h3>Improved</h3>
 <ul>
-<li>Antigravity CLI now shows as working when another app starts it in the background.</li>
-<li>If Melora quits before a task-finished notification reaches your iPhone, it is sent when you reopen Melora within a few minutes.</li>
+<li>Avoid conflicting approval prompts in T3 Code managed Claude sessions by delivering read-only approval notifications with direct jump-back, while keeping remote phone approvals active in T3 Code integrated terminals.</li>
 </ul>
 <h3>Note</h3>
 <ul>
 <li>Requires macOS 14.0 or later.</li>
 </ul>
 ]]></description>
-            <enclosure url="https://github.com/monoedge-labs/melora-releases/releases/download/v1.0.52/Melora_v1.0.52_arm64.zip" length="15023511" type="application/octet-stream" sparkle:edSignature="IXsLxisLdIfsEd1DyCOHkLg/pCkvcJy7rm6quk9Od2p6aA7os9yybwvmyEwZEx84xQ/5tvUT0qPSHL0K4grUAQ=="/>
+            <enclosure url="https://github.com/monoedge-labs/melora-releases/releases/download/v1.0.53/Melora_v1.0.53_arm64.zip" length="15051761" type="application/octet-stream" sparkle:edSignature="qN4ZN3UW/uXizTIlU5QR2G9vC7Z/SYVLv/xgVPJb+8LciHKE9awJME43z4CbLv7C/jRhKnIKlG8TC6r8957rDg=="/>
         </item>
     </channel>
 </rss>
