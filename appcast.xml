@@ -3,24 +3,25 @@
     <channel>
         <title>Melora</title>
         <item>
-            <title>1.0.57</title>
-            <pubDate>Wed, 30 Dec 2026 00:44:55 +0800</pubDate>
+            <title>1.0.58</title>
+            <pubDate>Fri, 01 Jan 2027 00:40:57 +0800</pubDate>
             <sparkle:fullReleaseNotesLink>https://melora.zausau.com/changelog/</sparkle:fullReleaseNotesLink>
-            <sparkle:version>1.0.57</sparkle:version>
-            <sparkle:shortVersionString>1.0.57</sparkle:shortVersionString>
+            <sparkle:version>1.0.58</sparkle:version>
+            <sparkle:shortVersionString>1.0.58</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
             <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-            <description><![CDATA[<h3>Fixed</h3>
+            <description><![CDATA[<h3>Improved</h3>
 <ul>
-<li>Match Codex desktop follow-up questions in continued conversations to the active session so titles, jump actions, and answered status stay accurate.</li>
-<li>Open Codex desktop conversations directly in Codex instead of routing through a terminal pane that started the background daemon earlier.</li>
+<li>Reduce background work when checking for active sessions in large conversation histories.</li>
+<li>Speed up startup with multiple Codex accounts and make the inbox more responsive when many sessions are open.</li>
+<li>Avoid sending duplicate updates to your iPhone when session changes coincide with a connection check.</li>
 </ul>
 <h3>Note</h3>
 <ul>
 <li>Requires macOS 14.0 or later.</li>
 </ul>
 ]]></description>
-            <enclosure url="https://github.com/monoedge-labs/melora-releases/releases/download/v1.0.57/Melora_v1.0.57_arm64.zip" length="15092973" type="application/octet-stream" sparkle:edSignature="QlacKL3rzmwBMo+5JXHNbGd13/G4BlxqX7AdS91insigqGZ55c0YQogno+zkEs8E/VZDOIsvtJJpbaIZBRgeBA=="/>
+            <enclosure url="https://github.com/monoedge-labs/melora-releases/releases/download/v1.0.58/Melora_v1.0.58_arm64.zip" length="15101670" type="application/octet-stream" sparkle:edSignature="I0FotMdg+m2FaYnNDm5Y5iPMZesGOe6nE8QGzt1u12Z+WCtnKfMhg0/fsa/rkGDW50cSayrxNLsZle7qWMGRCg=="/>
         </item>
     </channel>
 </rss>
